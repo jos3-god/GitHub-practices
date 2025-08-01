@@ -1,0 +1,17 @@
+body {
+    color: white;
+    background-color: black;
+}
+
+div {
+    margin: auto;
+    text-align: center;
+    align-items: center;
+    height: 100vh;
+}
+h1 {
+    font-size: 3em;
+}
+h2 {
+    font-size: 2em;
+}
